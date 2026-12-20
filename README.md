@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hey all, I'm CrimsonOrbit20 🌱
 
-<!--
-**CrimsonOrbit20/CrimsonOrbit20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student · Making the web a bit faster
 
-Here are some ideas to get you started:
+**Tech I use:** OCaml, Python & FastAPI, JavaScript, Python & PyTorch, TypeScript & Next.js, SQL, Swift
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm up to
+
+- 🔨 Building a static site generator
+- 📚 Learning Elixir and Scala
+- 🧪 Exploring clean code
+
+### Interests
+
+- web performance
+- debugging
+
+### A few things about me
+
+- 🎯 Interested in web performance and debugging
+- 🌱 Learning Latvian and Greek
+- 🔭 Currently building a side project that keeps growing
+
+_Feel free to reach out if something here resonates._
